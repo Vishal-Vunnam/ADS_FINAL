@@ -1,0 +1,4 @@
+# Concept glossary: canonical_concept -> list of surface forms across eras.
+# Surface forms get substituted with the canonical token (e.g. __qualia__)
+# prior to feature extraction. ~20 concepts targeted across epistemology,
+# ethics, and metaphysics.

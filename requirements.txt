@@ -1,0 +1,12 @@
+nltk
+spacy
+scikit-learn
+numpy
+pandas
+scipy
+gutenbergpy
+pyyaml
+matplotlib
+seaborn
+jupyter
+pytest
